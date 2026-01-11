@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Estate Property Website</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-around;
+      background: #ffffff;
+      padding: 0.8rem 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2c5364;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .container {
+      padding: 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: #203a43;
+      border-left: 4px solid #2c5364;
+      padding-left: 8px;
+    }
+
+    .property-card {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+    }
+
+    .property-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .property-info {
+      padding: 1rem;
+    }
+
+    .property-info h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .price {
+      color: #007b5e;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    .property-info p {
+      font-size: 0.9rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      background: #2c5364;
+      color: #fff;
+      padding: 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #203a43;
+    }
+
+    .contact-box {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.2rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin-bottom: 0.6rem;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #203a43;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+    }
+
+    @media (min-width: 768px) {
+      header h1 {
+        font-size: 2.3rem;
+      }
+
+      .property-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem;
+      }
+
+      .btn {
+        width: auto;
+        padding: 10px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Labour Square Real Estate</h1>
+    <p>Buy • Sell • Rent Properties in Labour Square, Karachi</p>
+  </header>
+
+  <nav>
+    <a href="#properties">Properties</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <section id="properties">
+      <h2>Available Properties – Labour Square</h2>
+
+      <div class="property-grid">
+        <div class="property-card">
+          <img src="https://via.placeholder.com/400x300" alt="House" />
+          <div class="property-info">
+            <h3>Luxury House – Labour Square</h3>
+            <div class="price">PKR 2.5 Crore</div>
+            <p>5 Marla modern house with parking, security and near main road.</p>
+            <a href="#contact" class="btn">Contact on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img src="https://via.placeholder.com/400x300" alt="Plot" />
+          <div class="property-info">
+            <h3>Residential Plot</h3>
+            <div class="price">PKR 95 Lakh</div>
+            <p>Prime location plot in Labour Square, Karachi.</p>
+            <a href="#contact" class="btn">Contact on WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img src="https://via.placeholder.com/400x300" alt="Apartment" />
+          <div class="property-info">
+            <h3>Apartment</h3>
+            <div class="price">PKR 1.2 Crore</div>
+            <p>2 Bed apartment, ideal for family living.</p>
+            <a href="#contact" class="btn">Contact on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>
+        Labour Square Real Estate is a trusted property dealer in Karachi,
+        specializing in buying, selling, and renting houses, plots, and
+        apartments in Labour Square Society. We believe in honest dealing and
+        long-term client relationships.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-box">
+        <p><strong>Phone / WhatsApp:</strong> +92 300 1234567</p>
+        <p><strong>Email:</strong> info@laboursquareestate.com</p>
+        <a href="https://wa.me/923001234567?text=Hello%20I%20am%20interested%20in%20property%20in%20Labour%20Square%20Karachi" class="btn">Chat on WhatsApp</a>
+      </div>
+
+      <br />
+
+      <div class="contact-box">
+        <h3>Our Location – Labour Square, Karachi</h3>
+        <iframe
+          src="https://www.google.com/maps?q=Labour%20Square%20Karachi&output=embed"
+          width="100%"
+          height="250"
+          style="border:0; border-radius:12px; margin-top:10px;"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Dream Property Real Estate. All Rights Reserved.</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923001234567" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; padding:14px 18px; border-radius:50px; text-decoration:none; font-weight:bold; box-shadow:0 8px 20px rgba(0,0,0,0.3); z-index:1000;">WhatsApp</a>
+
+</body>
+</html>
